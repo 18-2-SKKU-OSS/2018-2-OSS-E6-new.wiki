@@ -1,0 +1,1 @@
+rebase, commit --amend 다시 사용하여 문제 해결하였습니다.
