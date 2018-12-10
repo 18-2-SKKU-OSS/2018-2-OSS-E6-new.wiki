@@ -36,6 +36,8 @@ Welcome to the 2018-2-OSS-E6-new wiki!
 12/10 yhjsoar - 언어 선택 메뉴를 생성 (아직은 korean을 선택해도 영어로 출력됨)
 
 12/10 yjh1534 - 처음 게임이 시작할 때 한국어를 선택하였을 경우 Scoreboard.cpp 파일에서 script를 출력할 때, 번역된 스크립트를 출력하도록 수정
+
+12/10 yhjsoar - language 변수 추가 및 menu.cpp 번역
 ***
 12/11 yjh1534 - 한글판 메뉴얼인 kor_manual.md 작성
 
