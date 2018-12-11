@@ -24,8 +24,14 @@ Welcome to the 2018-2-OSS-E6-new wiki!
 12/07 yjh1534 - Scoreboard에서 게임보드 사이즈를 입력받을 때, 범위 외의 숫자를 입력할 경우, 경고문구를 출력하고 다시 입력을 받도록 수정
 
 12/07 hwan3526 - 게임 시작시 게임보드 사이즈를 입력받을 때, 메뉴로 돌아갈 수 있도록 수정
+
+12/07 Leeinsu1 - 게임 시작 시 나오는 문구 고침
 ***
 12/08 hwan3526 - Scoreboard에서 게임보드 사이즈를 입력 받을때, 메뉴로 돌아갈 수 있도록 수정
+
+12/08 Leeinsu1 - 게임 도중 메뉴로 돌아가는 버튼을 만듬(저장 후에도 메뉴로 돌아갈수 있게 수정함).
+
+12/08 Leeinsu1 - 쓸모없는 코드 삭제
 ***
 12/10 yhjsoar - 게임 저장 파일을 지우고 커밋하여 저장되지 않은 상태에서 continue를 선택했을 때의 오류를 수정
 
@@ -50,3 +56,5 @@ Welcome to the 2018-2-OSS-E6-new wiki!
 12/11 hwan3526 - 일부 부자연스러운 문장을 수정
 
 12/11 yhjsoar - github page 생성 및 편집
+
+12/11 Leeinsu1 - cmake download manual 업로드
