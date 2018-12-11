@@ -48,3 +48,5 @@ Welcome to the 2018-2-OSS-E6-new wiki!
 12/11 hwan3526 - 처음 게임이 시작할 때 한국어를 선택하였을 경우 game.cpp 파일에서 script를 출력할 때, 번역된 스크립트를 출력하도록 수정
 
 12/11 hwan3526 - 일부 부자연스러운 문장을 수정
+
+12/11 yhjsoar - github page 생성 및 편집
